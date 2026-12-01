@@ -361,7 +361,7 @@ export const en: SiteContent = {
       },
       {
         slug: "kim-joon-hyun",
-        name: "Joon-Hyun Kim",
+        name: "Jun-Hyun Kim",
         position: "Secretary General",
         role: "Chief Executive Officer, AIBIX Lab",
         bio: "Formerly executive vice president for communications at JTBC, executive director of communications at Hanssem, and a reporter with the JoongAng Ilbo and JTBC. Led a digital asset project while at JTBC. Currently president of a public relations agency and chief executive of AIBIX Lab, which operates AIBIX Score, an index of brand competitiveness in artificial intelligence.",

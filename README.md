@@ -90,8 +90,8 @@ npx serve out
 | 파일 | 원본 (sci-docs) |
 | --- | --- |
 | `sci-introduction-{ko,en}.pdf` | `introduction/final/SCI_소개서_한글_v1.2_261024.pdf`, `SCI_Introduction_EN_v1.2_261024.pdf` 그대로 |
-| `sci-membership-guide-{ko,en}.pdf` | `membership/revision/SCI_사원가입안내_v1.2_261106`, `SCI_Membership_Guide_EN_v1.2_261106`의 웹용 판 |
-| `sci-sponsorship-guide-{ko,en}.pdf` | `sponsorship/revision/SCI_후원안내_v1.6_261106`, `SCI_Sponsorship_Guide_EN_v1.6_261106`의 웹용 판 |
+| `sci-membership-guide-{ko,en}.pdf` | `membership/revision/SCI_사원가입안내_v1.2.1_261201`, `SCI_Membership_Guide_EN_v1.2.1_261201`의 웹용 판 |
+| `sci-sponsorship-guide-{ko,en}.pdf` | `sponsorship/revision/SCI_후원안내_v1.6.1_261201`, `SCI_Sponsorship_Guide_EN_v1.6.1_261201`의 웹용 판 |
 
 웹용 판은 원본과 내용이 같고 연락처만 다르다. 원본의 문의 표(사무총장·사무국장 휴대폰과 개인 메일)와 가입 신청서 제출처를 `contact@seoulcrypto.institute` 하나로 바꿨다. 개인 연락처는 사이트에도 PDF에도 올리지 않는다.
 
@@ -123,10 +123,10 @@ done
 빌드하고 원본과 비교한다. 결과는 `$W/<p>/revision/<이름>_web.pdf`에 생긴다.
 
 ```sh
-SCRATCH=$W/tool PROJ=$W/membership  BUILDER=build_docx.js    zsh $DOCS/tools/build.sh SCI_사원가입안내_v1.2_261106_web SCI_사원가입안내_v1.2_261106
-SCRATCH=$W/tool PROJ=$W/membership  BUILDER=build_docx_en.js zsh $DOCS/tools/build.sh SCI_Membership_Guide_EN_v1.2_261106_web SCI_Membership_Guide_EN_v1.2_261106
-SCRATCH=$W/tool PROJ=$W/sponsorship BUILDER=build_docx.js    zsh $DOCS/tools/build.sh SCI_후원안내_v1.6_261106_web SCI_후원안내_v1.6_261106
-SCRATCH=$W/tool PROJ=$W/sponsorship BUILDER=build_docx_en.js zsh $DOCS/tools/build.sh SCI_Sponsorship_Guide_EN_v1.6_261106_web SCI_Sponsorship_Guide_EN_v1.6_261106
+SCRATCH=$W/tool PROJ=$W/membership  BUILDER=build_docx.js    zsh $DOCS/tools/build.sh SCI_사원가입안내_v1.2.1_261201_web SCI_사원가입안내_v1.2.1_261201
+SCRATCH=$W/tool PROJ=$W/membership  BUILDER=build_docx_en.js zsh $DOCS/tools/build.sh SCI_Membership_Guide_EN_v1.2.1_261201_web SCI_Membership_Guide_EN_v1.2.1_261201
+SCRATCH=$W/tool PROJ=$W/sponsorship BUILDER=build_docx.js    zsh $DOCS/tools/build.sh SCI_후원안내_v1.6.1_261201_web SCI_후원안내_v1.6.1_261201
+SCRATCH=$W/tool PROJ=$W/sponsorship BUILDER=build_docx_en.js zsh $DOCS/tools/build.sh SCI_Sponsorship_Guide_EN_v1.6.1_261201_web SCI_Sponsorship_Guide_EN_v1.6.1_261201
 ```
 
 확인할 것:
