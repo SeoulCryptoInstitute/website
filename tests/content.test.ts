@@ -94,7 +94,7 @@ test("fellows and advisers follow introduction v1.2", () => {
   for (const n of ["Jun-Hyun Kim", "Joong-Hyuk Chang", "Jun-Ki Hong", "Hyun-Ok Oh", "Min-Ho Yoo", "Chang-Ho Jin",
     "Soo-Hyun Ahn", "Hyo-Jin Lee", "Chul Choi"])
     assert.ok(enNames.includes(n), n);
-  assert.ok(!enNames.includes("Joon-Hyun Kim"), "introduction v1.2.1 spells it Jun-Hyun Kim");
+  assert.ok(!enNames.includes("Joon-Hyun Kim"), "sci-docs 2026-12-01 spells it Jun-Hyun Kim");
   const pos = Object.fromEntries(
     ko.people.members.filter((m) => m.position).map((m) => [m.name, m.position]),
   );

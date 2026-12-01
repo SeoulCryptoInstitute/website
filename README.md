@@ -89,7 +89,7 @@ npx serve out
 
 | 파일 | 원본 (sci-docs) |
 | --- | --- |
-| `sci-introduction-{ko,en}.pdf` | `introduction/final/SCI_소개서_한글_v1.2_261024.pdf`, `SCI_Introduction_EN_v1.2.1_261201.pdf` 그대로 |
+| `sci-introduction-{ko,en}.pdf` | `introduction/final/SCI_소개서_한글_v1.2_261024.pdf`, `SCI_Introduction_EN_v1.2_261024.pdf` 그대로 |
 | `sci-membership-guide-{ko,en}.pdf` | `membership/revision/SCI_사원가입안내_v1.2.1_261201`, `SCI_Membership_Guide_EN_v1.2.1_261201`의 웹용 판 |
 | `sci-sponsorship-guide-{ko,en}.pdf` | `sponsorship/revision/SCI_후원안내_v1.6.1_261201`, `SCI_Sponsorship_Guide_EN_v1.6.1_261201`의 웹용 판 |
 

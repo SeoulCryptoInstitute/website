@@ -487,7 +487,7 @@ export const en: SiteContent = {
       {
         tag: "Introduction",
         title: "SCI Introduction",
-        body: "SCI's official introduction: why it is needed now, what it researches and proposes, how it works and who is involved (v1.2.1).",
+        body: "SCI's official introduction: why it is needed now, what it researches and proposes, how it works and who is involved (v1.2).",
         status: "Download PDF",
         href: "/files/sci-introduction-en.pdf",
       },
