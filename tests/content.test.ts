@@ -91,9 +91,10 @@ test("fellows and advisers follow introduction v1.2", () => {
   assert.deepEqual(en.people.members.map((m) => m.slug), ko.people.members.map((m) => m.slug));
   assert.deepEqual(en.people.advisors.map((m) => m.slug), ko.people.advisors.map((m) => m.slug));
   const enNames = en.people.members.map((m) => m.name);
-  for (const n of ["Joong-Hyuk Chang", "Jun-Ki Hong", "Hyun-Ok Oh", "Min-Ho Yoo", "Chang-Ho Jin",
+  for (const n of ["Jun-Hyun Kim", "Joong-Hyuk Chang", "Jun-Ki Hong", "Hyun-Ok Oh", "Min-Ho Yoo", "Chang-Ho Jin",
     "Soo-Hyun Ahn", "Hyo-Jin Lee", "Chul Choi"])
     assert.ok(enNames.includes(n), n);
+  assert.ok(!enNames.includes("Joon-Hyun Kim"), "introduction v1.2.1 spells it Jun-Hyun Kim");
   const pos = Object.fromEntries(
     ko.people.members.filter((m) => m.position).map((m) => [m.name, m.position]),
   );
